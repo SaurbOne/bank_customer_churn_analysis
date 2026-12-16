@@ -4,9 +4,9 @@ _This project focuses on analyzing customer churn in the banking industry to ide
 ---
 
 ## Table of Contents
-<a href="#overview">Overview</a>
-<a href="#business-problem">Business Problem</a>
-<a href="#objectives">Objectives</a>
+- <a href="#overview">Overview</a>
+- <a href="#business-problem">Business Problem</a>
+- <a href="#objectives">Objectives</a>
 
 ---
 <h2><a class="anchor" id="overview"></a>Overview</h2>
