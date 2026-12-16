@@ -7,6 +7,16 @@ _This project focuses on analyzing customer churn in the banking industry to ide
 - <a href="#overview">Overview</a>
 - <a href="#business-problem">Business Problem</a>
 - <a href="#objectives">Objectives</a>
+- <a href="#tools-technologies">Tools & Technologies Used</a>
+- <a href="#dataset-description">Dataset Description</a>
+- <a href="#data-cleaning">Data Cleaning & Preparation</a>
+- <a href="#eda">Exploratory Data Analysis (EDA)</a>
+- <a href="#kpis">Key Performance Indicators (KPIs)</a>
+- <a href="#powerbi-dashboard">Power BI Dashboard</a>
+- <a href="#dashboard-preview">Dashboard Preview</a>
+- <a href="#key-insights">Key Insights and Recommendation</a>
+- <a href="#project-structure">Project Structure</a>
+- <a href="#author">Author</a>
 
 ---
 <h2><a class="anchor" id="overview"></a>Overview</h2>
@@ -45,10 +55,11 @@ The objective is to analyze customer and account-related information to identify
 ---
 <h2><a class="anchor" id="dataset-description"></a>Dataset Description</h2>
 
-The dataset contains customer demographic information and banking account details.
-The data is organized into two tables:
++ The dataset contains customer demographic information and banking account details.
++ The data is organized into two tables:
+
 1. Customer_Info
--- Contains customer demographic and personal information.
++ Contains customer demographic and personal information.
 - CustomerID
 - Surname
 - CreditScore
@@ -59,7 +70,7 @@ The data is organized into two tables:
 - EstimatedSalary
 
 2. Account_Info
--- Contains customer banking and account-related information.
++ Contains customer banking and account-related information.
 - CustomerId
 - Balance
 - NumOfProducts
@@ -68,15 +79,15 @@ The data is organized into two tables:
 - Exited
 
 Key Column: Exited
-1 = Customer has left the bank (Churned).
-0 = Customer has remained with the bank (Retained).
-The two tables are connected using CustomerID / CustomerId.
+- 1 = Customer has left the bank (Churned).
+- 0 = Customer has remained with the bank (Retained).
++ The two tables are connected using CustomerID / CustomerId.
 
 ---
 <h2><a class="anchor" id="data-cleaning"></a>Data Cleaning & Preparation</h2>
 
-Data cleaning and preparation were performed using Microsoft Excel.
-The following activities were carried out:
++ Data cleaning and preparation were performed using Microsoft Excel.
++ The following activities were carried out:
 - Identified and removed duplicate records.
 - Standardized inconsistent geographical category values.
 - Identified and handled inconsistent and missing values.
@@ -111,10 +122,10 @@ The following KPIs were calculated to understand customer churn and retention:
 - Retention Rate (%)
 - Average Account Balance
 
-- Churn Rate Formula:
++ Churn Rate Formula:
 Churn Rate = (Churned Customers / Total Customers) × 100
 
-- Retention Rate Formula:
++ Retention Rate Formula:
 Retention Rate = (Retained Customers / Total Customers) × 100
 
 ---
@@ -161,7 +172,9 @@ It includes visualizations covering:
 
 ---
 <h2><a class="anchor" id="project-structure"></a>Project Structure</h2>
+
 ```
+
 Bank-Customer-Churn-Analysis/
 │
 ├── data/
@@ -187,6 +200,7 @@ Bank-Customer-Churn-Analysis/
 │   └── bank_customer_analysis.png
 │
 └── README.md
+
 ```
 
 ---
