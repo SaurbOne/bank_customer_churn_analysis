@@ -8,3 +8,4 @@ my-project/
 │   └── index.tsx
 ├── package.json
 └── README.md
+```
