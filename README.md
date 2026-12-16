@@ -55,9 +55,9 @@ The objective is to analyze customer and account-related information to identify
 ---
 <h2><a class="anchor" id="dataset-description"></a>Dataset Description</h2>
 
-+ The dataset contains customer demographic information and banking account details.
-+ The data is organized into two tables:
+The dataset contains customer demographic information and banking account details
 
+The data is organized into two tables:
 1. Customer_Info
 + Contains customer demographic and personal information.
 - CustomerID
@@ -86,8 +86,9 @@ Key Column: Exited
 ---
 <h2><a class="anchor" id="data-cleaning"></a>Data Cleaning & Preparation</h2>
 
-+ Data cleaning and preparation were performed using Microsoft Excel.
-+ The following activities were carried out:
+Data cleaning and preparation were performed using Microsoft Excel.
+
+The following activities were carried out:
 - Identified and removed duplicate records.
 - Standardized inconsistent geographical category values.
 - Identified and handled inconsistent and missing values.
@@ -122,11 +123,11 @@ The following KPIs were calculated to understand customer churn and retention:
 - Retention Rate (%)
 - Average Account Balance
 
-+ Churn Rate Formula:
-Churn Rate = (Churned Customers / Total Customers) × 100
+Churn Rate Formula:
+- Churn Rate = (Churned Customers / Total Customers) × 100
 
-+ Retention Rate Formula:
-Retention Rate = (Retained Customers / Total Customers) × 100
+Retention Rate Formula:
+- Retention Rate = (Retained Customers / Total Customers) × 100
 
 ---
 <h2><a class="anchor" id="powerbi-dashboard"></a>Power BI Dashboard</h2>
@@ -144,7 +145,7 @@ It includes visualizations covering:
 
 ---
 <h2><a class="anchor" id="dashboard-preview"></a>Dashboard Preview</h2>
-
+![App screenshot](screenshots/bank_churn_analysis.png)
 
 ---
 <h2><a class="anchor" id="key-insights"></a>Key Insights and Recommendation</h2>
