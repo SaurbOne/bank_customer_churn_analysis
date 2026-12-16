@@ -48,7 +48,7 @@ The objective is to analyze customer and account-related information to identify
 The dataset contains customer demographic information and banking account details.
 The data is organized into two tables:
 1. Customer_Info
-Contains customer demographic and personal information.
+-- Contains customer demographic and personal information.
 - CustomerID
 - Surname
 - CreditScore
@@ -59,7 +59,7 @@ Contains customer demographic and personal information.
 - EstimatedSalary
 
 2. Account_Info
-Contains customer banking and account-related information.
+-- Contains customer banking and account-related information.
 - CustomerId
 - Balance
 - NumOfProducts
