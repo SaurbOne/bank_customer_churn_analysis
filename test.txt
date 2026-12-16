@@ -1,0 +1,10 @@
+## Project Structure
+
+```text
+my-project/
+├── src/
+│   ├── components/
+│   │   └── Button.tsx
+│   └── index.tsx
+├── package.json
+└── README.md
