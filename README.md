@@ -59,7 +59,9 @@ The dataset contains customer demographic information and banking account detail
 
 The data is organized into two tables:
 1. Customer_Info
-+ Contains customer demographic and personal information.
+
+Contains customer demographic and personal information.
+
 - CustomerID
 - Surname
 - CreditScore
@@ -70,7 +72,9 @@ The data is organized into two tables:
 - EstimatedSalary
 
 2. Account_Info
-+ Contains customer banking and account-related information.
+
+Contains customer banking and account-related information.
+
 - CustomerId
 - Balance
 - NumOfProducts
@@ -81,7 +85,8 @@ The data is organized into two tables:
 Key Column: Exited
 - 1 = Customer has left the bank (Churned).
 - 0 = Customer has remained with the bank (Retained).
-+ The two tables are connected using CustomerID / CustomerId.
+
+The two tables are connected using CustomerID / CustomerId.
 
 ---
 <h2><a class="anchor" id="data-cleaning"></a>Data Cleaning & Preparation</h2>
@@ -145,7 +150,8 @@ It includes visualizations covering:
 
 ---
 <h2><a class="anchor" id="dashboard-preview"></a>Dashboard Preview</h2>
-![App screenshot](screenshots/bank_churn_analysis.png)
+
+![Bank Churn Dashboard](screenshots/bank_churn_analysis.png)
 
 ---
 <h2><a class="anchor" id="key-insights"></a>Key Insights and Recommendation</h2>
