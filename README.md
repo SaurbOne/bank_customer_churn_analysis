@@ -48,14 +48,14 @@ The objective is to analyze customer and account-related information to identify
 ---
 <h2><a class="anchor" id="tools-technologies"></a>Tools & Technologies Used</h2>
 
-- Microsoft Excel: Data cleaning and preparation
-- MySQL 8.0: Data storage, SQL queries and exploratory analysis
-- Power BI: Data visualization and interactive dashboard development
+- Microsoft Excel: Data cleaning and preparation.
+- MySQL 8.0: Data storage, SQL queries and exploratory analysis.
+- Power BI: Data visualization and interactive dashboard development.
 
 ---
 <h2><a class="anchor" id="dataset-description"></a>Dataset Description</h2>
 
-The dataset contains customer demographic information and banking account details
+The dataset contains customer demographic information and banking account details.
 
 The data is organized into two tables:
 1. Customer_Info
@@ -190,6 +190,7 @@ Bank-Customer-Churn-Analysis/
 │   └── bank_churn_data_dictionary.csv
 │
 ├── documentation/
+|   ├── dax_queries.md
 │   ├── business_problem.md
 │   ├── business_question.md
 │   ├── insights_and_recommendations.md
