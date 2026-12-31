@@ -8,7 +8,7 @@
 
 ## 2. What customer-retention strategies could the bank consider?
 - Bank should Offer less products because customers which has more no. of products have higher Churn rate.
-- retention strategies
+- Retention Strategies:
   - Customer re-engagement campaigns
   - Personalized banking services
   - Customer feedback and satisfaction surveys
