@@ -190,9 +190,9 @@ Bank-Customer-Churn-Analysis/
 │   └── bank_churn_data_dictionary.csv
 │
 ├── documentation/
-|   ├── dax_queries.md
 │   ├── business_problem.md
 │   ├── business_question.md
+|   ├── dax_queries.md
 │   ├── insights_and_recommendations.md
 │   └── kpis_graphs_charts.md
 │
