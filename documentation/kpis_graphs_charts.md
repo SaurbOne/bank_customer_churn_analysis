@@ -1,6 +1,6 @@
 # Dashboard1>
 ## KPIs:
-1. Total Customers: Total number of customers
+1. Total Customers: Total number of customers.
 2. Churned Customers: Number of customers who have left the bank.
 3. Retained Customers: Number of customers who have remained with the bank.
 4. Churn Rate: Percentage of customers who have left the bank.
@@ -26,7 +26,7 @@
 1. Retention Rate by Number of Products
 2. Churn Rate by Number of Products
 3. Churn Rate by Salary Groups
-4. Average Balance by Churned and Retained Customers.
+4. Average Balance by Churned and Retained Customers
 5. Churn Rate by Tenure
 
 
